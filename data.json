@@ -215,12 +215,6 @@
     },
     {
       "link": "/play/",
-      "label": "Live Casino",
-      "submenu": [],
-      "openInNewTab": false
-    },
-    {
-      "link": "/play/",
       "label": "Login",
       "submenu": [],
       "openInNewTab": false
@@ -351,8 +345,8 @@
     }
   ],
   "url": "britsinoonline.com",
-  "_generated_at": "2026-12-07T14:43:41.301Z",
+  "_generated_at": "2026-12-07T19:15:24.776Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-07T14:43:41.953Z",
-  "_deploy_trigger": "qdldp"
+  "_last_deploy": "2026-12-07T19:15:25.422Z",
+  "_deploy_trigger": "40k2uy"
 }
